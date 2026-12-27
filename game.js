@@ -33,7 +33,7 @@ function record(slug, score, correct, total, missedKeys, rightKeys) {
 const mastered = (slug) => { const seen = store.get()[slug]?.seen || {}; return bySlug.get(slug).ids.filter((id) => seen[id]).length; };
 
 // ---------------------------------------------------------------- stage
-// Frames are pre-rendered by tools/game_frames.mjs (a live model build takes seconds on a phone).
+// Frames are rendered ahead of time (a live model build takes seconds on a phone). The renderer isn't in this repo.
 // Dragging scrubs the plain turntable frames; on release it eases back to the question's view.
 const metas = {};
 const meta = async (slug) => (metas[slug] ||= (await fetch(`frames/${slug}/meta.json`)).json());

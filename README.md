@@ -16,7 +16,7 @@ It's a study aid, not a clinical reference.
 
 ## How it works
 
-Plain HTML, CSS and JavaScript, with no framework and no server. The models are rendered ahead of time as image frames, one every five degrees, because building a 3D model live takes seconds on a phone. Dragging moves through those frames, and letting go turns the model back to the question's view.
+Plain HTML, CSS and JavaScript, with no framework and no server. The models are written in code with the [Anatomy](https://github.com/wheresryan22/anatomy) drawing kit and rendered ahead of time as image frames, one every five degrees, because building a 3D model live takes seconds on a phone. The renderer isn't in this repo. Dragging moves through those frames, and letting go turns the model back to the question's view.
 
 | Path | What it holds |
 |---|---|

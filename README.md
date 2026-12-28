@@ -26,3 +26,7 @@ Plain HTML, CSS and JavaScript, with no framework and no server. The models are 
 | `videos/` | the lecture videos |
 
 To run it locally, start `python3 -m http.server` in this folder and open `http://localhost:8000`.
+
+## Licence
+
+The code (`game.js`, `index.html` and `style.css`) is under the [MIT licence](LICENSE). The licence doesn't cover the questions, the videos and their narration, or the pictures of the models: `questions/`, `videos/`, `frames/` and `docs/`.
